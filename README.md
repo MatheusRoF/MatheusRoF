@@ -21,9 +21,13 @@
 
 ### 📈 GitHub activity
 
+Most of my day-to-day work happens in private repositories on my work account, **[@mds-matheusrferreira](https://github.com/mds-matheusrferreira)**.
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=MatheusRoF&theme=midnight-purple&hide_border=true" alt="GitHub streak" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=MatheusRoF&theme=midnight-purple&hide_border=true" alt="GitHub streak (personal)" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=mds-matheusrferreira&theme=midnight-purple&hide_border=true" alt="GitHub streak (work account)" />
 </div>
+<p align="center"><sub>Personal account · Work account</sub></p>
 
 ---
 
