@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=9955FF&size=32&center=true&vCenter=true&width=900&lines=Hi,+I'm+Matheus+Rodrigues+Ferreira+👋;Building+with+Next.js,+TypeScript+and+Laravel;Welcome!+😁)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=9955FF&size=32&center=true&vCenter=true&width=900&lines=Hi,+I'm+Matheus+Rodrigues+Ferreira+👋;Full+Stack+Developer+·+Laravel,+Next.js+and+local+AI;Welcome!+😁)](https://git.io/typing-svg)
 
 </div>
 
@@ -44,11 +44,11 @@ Most of my day-to-day work happens in private repositories on my work account, *
 ### 🌐 Find me
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/matheus-rodrigues-06754617a" target="_blank">
+  <a href="https://www.linkedin.com/in/matheus-rodrigues-ferreira-06754617a/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://matheusrodev.notion.site/Portfolio-b9180634c83d47ecb82c1150edb4d8de" target="_blank">
-    <img src="https://img.shields.io/badge/-Portfolio-%23000000?style=for-the-badge&logo=notion&logoColor=white" alt="Portfolio">
+  <a href="https://personal-website-beige-delta.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/-Portfolio-%232563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.instagram.com/matheus_rodf/" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
